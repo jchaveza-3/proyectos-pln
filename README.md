@@ -1,4 +1,4 @@
-# Proyectos Final
+# Proyecto Final
 
 ## 🤖 Proyecto Multi-Agent ReAct
 
