@@ -1,8 +1,4 @@
-# Proyectos Finales: Arquitecturas de Modelos de Lenguaje (LLMs)
-
-Este repositorio contiene los enunciados oficiales para el Proyecto Final del curso. Los alumnos deben elegir **una de las siguientes dos opciones** para desarrollar en grupos. Ambas opciones están optimizadas para ser ejecutadas en la versión gratuita de **Google Colab**.
-
----
+# Proyectos Final
 
 ## 🤖 Proyecto Multi-Agent ReAct
 
